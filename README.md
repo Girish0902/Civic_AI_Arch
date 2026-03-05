@@ -106,40 +106,35 @@ Legal templates
 
 ---
 
-🏗 Project Structure
+## 🏗 Project Structure
 
+```bash
 civicarch-ai/
-│
-├── client/ (React Frontend)
+├── client/                     # React Frontend
 │   ├── components/
 │   │   ├── ComplaintForm.jsx
 │   │   ├── DraftPreview.jsx
 │   │   ├── ReasoningPanel.jsx
 │   │   ├── LiteracyScore.jsx
-│   │   ├── Heatmap.jsx
-│   │
+│   │   └── Heatmap.jsx
 │   ├── services/
 │   │   └── api.js
-│   │
 │   └── App.jsx
 │
-├── server/ (FastAPI Backend)
+├── server/                     # FastAPI Backend
 │   ├── modules/
 │   │   ├── routing_engine.py
 │   │   ├── draft_generator.py
 │   │   ├── reasoning_engine.py
 │   │   ├── literacy_scorer.py
-│   │   ├── vectorstore_loader.py
-│   │
+│   │   └── vectorstore_loader.py
 │   ├── data/
 │   │   └── department_dataset.json
-│   │
 │   ├── main.py
 │   └── requirements.txt
 │
 └── README.md
-
-
+```
 ---
 
 🔥 Core Features
@@ -209,7 +204,7 @@ Suggestion: Add date range and ward number for better precision.
 
 ---
 
-5️⃣ Civic Transparency Heatmap (Demo Scope)
+5️⃣ Civic Transparency Heatmap
 
 Pincode-level issue clustering
 
@@ -272,34 +267,6 @@ Optional anonymous mode
 Positioned as drafting assistance (not legal advice)
 
 
-
----
-
-🎬 Demo Flow (90 Seconds)
-
-1. User speaks complaint (Hindi/Hinglish)
-
-
-2. System extracts structured information
-
-
-3. Routing engine identifies authority
-
-
-4. RTI draft generated instantly
-
-
-5. Legal reasoning panel displayed
-
-
-6. Civic literacy score shown
-
-
-7. Heatmap updates with issue cluster
-
-
-
-
 ---
 
 📊 Technical Feasibility
@@ -323,7 +290,7 @@ No dependency on live government APIs.
 Phase 1 – Freemium
 
 Free drafting
-Pro (₹149/month):
+Pro (₹149/month:
 
 Advanced templates
 
@@ -380,9 +347,4 @@ Democratize access to administrative justice
 
 ---
 
-📜 License
 
-MIT License (Recommended for Hackathons)
-
-
----
